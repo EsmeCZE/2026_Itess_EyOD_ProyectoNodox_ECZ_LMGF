@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="rootPane" prefHeight="720.0" prefWidth="1000.0"
+            style="-fx-background-color: #111827;"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.estructuras.MainController">
+    <top>
+        <MenuBar>
+            <menus>
+                <Menu text="Archivo">
+                    <items>
+                        <MenuItem text="Inicio" onAction="#irAInicio"/>
+                        <MenuItem text="Salir" onAction="#salirAplicacion"/>
+                    </items>
+                </Menu>
+                <Menu text="Ayuda">
+                    <items>
+                        <MenuItem text="Acerca de" onAction="#mostrarAcercaDe"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+    <center>
+        <VBox fx:id="menuPrincipalView" alignment="CENTER" spacing="18.0">
+            <padding><Insets top="30.0" right="45.0" bottom="30.0" left="45.0"/></padding>
+            <Label text="SISTEMA DE ESTRUCTURAS DE DATOS"
+                   alignment="CENTER" wrapText="true"
+                   style="-fx-text-fill: white; -fx-font-size: 30px; -fx-font-weight: bold;"/>
+            <Label text="MENÚ PRINCIPAL"
+                   style="-fx-text-fill: #cbd5e1; -fx-font-size: 18px;"/>
+
+            <GridPane alignment="CENTER" hgap="22.0" vgap="22.0" maxWidth="820.0">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="50.0"/>
+                    <ColumnConstraints percentWidth="50.0"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints percentHeight="50.0"/>
+                    <RowConstraints percentHeight="50.0"/>
+                </rowConstraints>
+
+                <VBox GridPane.columnIndex="0" GridPane.rowIndex="0" alignment="CENTER" spacing="12.0"
+                      minHeight="210.0" prefHeight="220.0"
+                      style="-fx-background-color: #dbeafe; -fx-background-radius: 18;">
+                    <padding><Insets top="20.0" right="18.0" bottom="20.0" left="18.0"/></padding>
+                    <Label text="☷" style="-fx-font-size: 36px; -fx-text-fill: #24528b;"/>
+                    <Label text="Estructuras lineales"
+                           style="-fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: #172554;"/>
+                    <Label text="Listas, pilas y colas"
+                           style="-fx-font-size: 16px; -fx-text-fill: #315b91;"/>
+                    <Button fx:id="btnLineales" text="Entrar" onAction="#abrirEstructurasLineales"
+                            prefWidth="130.0" prefHeight="36.0"
+                            style="-fx-background-color: #315b91; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-background-radius: 9; -fx-cursor: hand;"/>
+                </VBox>
+
+                <VBox GridPane.columnIndex="1" GridPane.rowIndex="0" alignment="CENTER" spacing="12.0"
+                      minHeight="210.0" prefHeight="220.0"
+                      style="-fx-background-color: #e2f2e7; -fx-background-radius: 18;">
+                    <padding><Insets top="20.0" right="18.0" bottom="20.0" left="18.0"/></padding>
+                    <Label text="♧" style="-fx-font-size: 36px; -fx-text-fill: #34784b;"/>
+                    <Label text="Árboles"
+                           style="-fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: #173b25;"/>
+                    <Label text="Árbol binario"
+                           style="-fx-font-size: 16px; -fx-text-fill: #34784b;"/>
+                    <Button fx:id="btnArboles" text="Entrar" onAction="#abrirArboles"
+                            prefWidth="130.0" prefHeight="36.0"
+                            style="-fx-background-color: #34784b; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-background-radius: 9; -fx-cursor: hand;"/>
+                </VBox>
+
+                <VBox GridPane.columnIndex="0" GridPane.rowIndex="1" alignment="CENTER" spacing="12.0"
+                      minHeight="210.0" prefHeight="220.0"
+                      style="-fx-background-color: #fcebd9; -fx-background-radius: 18;">
+                    <padding><Insets top="20.0" right="18.0" bottom="20.0" left="18.0"/></padding>
+                    <Label text="⑂" style="-fx-font-size: 36px; -fx-text-fill: #a56624;"/>
+                    <Label text="Grafos"
+                           style="-fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: #512f12;"/>
+                    <Label text="Nodos y conexiones"
+                           style="-fx-font-size: 16px; -fx-text-fill: #a56624;"/>
+                    <Button fx:id="btnGrafos" text="Entrar" onAction="#abrirGrafos"
+                            prefWidth="130.0" prefHeight="36.0"
+                            style="-fx-background-color: #a56624; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-background-radius: 9; -fx-cursor: hand;"/>
+                </VBox>
+
+                <VBox GridPane.columnIndex="1" GridPane.rowIndex="1" alignment="CENTER" spacing="12.0"
+                      minHeight="210.0" prefHeight="220.0"
+                      style="-fx-background-color: #f0e3fa; -fx-background-radius: 18;">
+                    <padding><Insets top="20.0" right="18.0" bottom="20.0" left="18.0"/></padding>
+                    <Label text="↕" style="-fx-font-size: 36px; -fx-text-fill: #8050a5;"/>
+                    <Label text="Ordenamiento y búsqueda" wrapText="true" alignment="CENTER"
+                           style="-fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #38204c;"/>
+                    <Label text="Métodos y algoritmos"
+                           style="-fx-font-size: 16px; -fx-text-fill: #8050a5;"/>
+                    <Button fx:id="btnOrdenamiento" text="Entrar" onAction="#abrirOrdenamientoBusqueda"
+                            prefWidth="130.0" prefHeight="36.0"
+                            style="-fx-background-color: #8050a5; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-background-radius: 9; -fx-cursor: hand;"/>
+                </VBox>
+            </GridPane>
+
+            <Label text="Proyecto de aplicación de estructuras de datos"
+                   style="-fx-text-fill: #9ca3af; -fx-font-size: 14px;"/>
+        </VBox>
+    </center>
+</BorderPane>
